@@ -1,0 +1,6 @@
+{
+  "name": "RideFlow",
+  "description": "A fully functional MERN-stack style cab booking web application featuring real-time passenger, driver, and admin portals.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
